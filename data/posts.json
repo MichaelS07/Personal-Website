@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "bfcm-first-time-buyers-second-order-2026",
+      "title": "Your Black Friday Buyers Are Worth More on Their Second Order",
+      "date": "2026-11-30",
+      "category": "Lifecycle",
+      "tags": [
+        "Email",
+        "E-commerce"
+      ],
+      "excerpt": "BFCM brought in first-time buyers at a discount. How I'd set up Klaviyo to win their second order without training them to wait for the next sale.",
+      "image": "images/blog/bfcm-first-time-buyers-second-order-2026.svg",
+      "image_alt": "A Klaviyo post-purchase flow splitting first-time buyers from repeat customers, with a four-step path for new customers",
+      "cta_headline": "Turn this weekend's new customers into repeat ones.",
+      "cta_text": "Send the store URL. I'll reply within one business day (Christchurch time) with what I'd change in your post-purchase flows."
+    },
+    {
       "slug": "black-friday-page-same-url-every-year",
       "title": "Keep Your Black Friday Page After the Sale (and Use the Same URL Next Year)",
       "date": "2026-11-23",
