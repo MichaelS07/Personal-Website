@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "slug": "google-shopping-christmas-delivery-times-2026",
+      "title": "Fix the Christmas Delivery Dates Google Shows for Your Products",
+      "date": "2026-12-07",
+      "category": "Paid Media",
+      "tags": [
+        "SEM",
+        "Shopify",
+        "E-commerce"
+      ],
+      "excerpt": "Google Shopping builds delivery dates from your Merchant Center settings. What to change for December, and why I wouldn't pause Shopping after your cut-off.",
+      "image": "images/blog/google-shopping-christmas-delivery-times-2026.svg",
+      "image_alt": "A Shopping listing whose delivery estimate is built from cut-off time, handling days and transit days, next to a December calendar marking the Christmas cut-off",
+      "cta_headline": "Make sure Google shows delivery dates you can keep.",
+      "cta_text": "Send the store URL. I'll reply within one business day (Christchurch time) with what I'd change in your Merchant Center before Christmas."
+    },
+    {
       "slug": "bfcm-first-time-buyers-second-order-2026",
       "title": "Your Black Friday Buyers Are Worth More on Their Second Order",
       "date": "2026-11-30",
