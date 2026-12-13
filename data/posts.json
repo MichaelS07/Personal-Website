@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "slug": "christmas-shutdown-store-search-2026",
+      "title": "Closing for Christmas? Don't Switch Your Store Off",
+      "date": "2026-12-14",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "Shopify",
+        "E-commerce"
+      ],
+      "excerpt": "Taking the store offline over the break can cost you in search. What Google recommends instead, and how I'd handle a Christmas close-down on Shopify.",
+      "image": "images/blog/christmas-shutdown-store-search-2026.svg",
+      "image_alt": "Two versions of a store over the Christmas break: one locked behind a password page, and one left open with a holiday banner and later dispatch date",
+      "cta_headline": "Get your store set up for the holiday break.",
+      "cta_text": "Send the store URL. I'll reply within one business day (Christchurch time) with what I'd change before you close for Christmas."
+    },
+    {
       "slug": "google-shopping-christmas-delivery-times-2026",
       "title": "Fix the Christmas Delivery Dates Google Shows for Your Products",
       "date": "2026-12-07",

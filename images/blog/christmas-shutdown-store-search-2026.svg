@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Two versions of a store over the Christmas break: one locked behind a password page and dropping out of search, one left open with a holiday banner and a January dispatch date">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="1080" cy="100" r="150" fill="#10b981" opacity="0.12"/>
+  <circle cx="110" cy="700" r="130" fill="#34d399" opacity="0.14"/>
+
+  <rect x="70" y="80" width="1060" height="620" rx="28" fill="#fff" stroke="#e2e8f0" filter="url(#s)"/>
+  <rect x="70" y="80" width="1060" height="64" rx="28" fill="#0f172a"/>
+  <rect x="70" y="116" width="1060" height="28" fill="#0f172a"/>
+  <text x="110" y="122" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#fff">Christmas break · Keep the store online</text>
+  <rect x="880" y="96" width="210" height="34" rx="17" fill="url(#g)"/>
+  <text x="985" y="119" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#fff">Pause, don't switch off</text>
+
+  <!-- Locked store -->
+  <rect x="120" y="190" width="440" height="440" rx="18" fill="#fff1f2" stroke="#fda4af"/>
+  <text x="150" y="234" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#be123c">PASSWORD PAGE ON</text>
+  <rect x="150" y="260" width="380" height="250" rx="14" fill="#fff" stroke="#fecdd3"/>
+  <rect x="300" y="320" width="80" height="64" rx="10" fill="#be123c"/>
+  <path d="M315 320 v-18 a25 25 0 0 1 50 0 v18" stroke="#be123c" stroke-width="10" fill="none"/>
+  <circle cx="340" cy="350" r="8" fill="#fff"/>
+  <text x="340" y="440" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#475569">Store locked</text>
+  <text x="340" y="470" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#94a3b8">Enter password to continue</text>
+  <text x="150" y="560" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#0f172a">Whole site hidden from search</text>
+  <text x="150" y="592" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Pages can drop out of Google</text>
+
+  <!-- Open store -->
+  <rect x="640" y="190" width="440" height="440" rx="18" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="670" y="234" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#047857">STORE STAYS OPEN</text>
+  <rect x="670" y="260" width="380" height="250" rx="14" fill="#fff" stroke="#d1fae5"/>
+  <rect x="670" y="260" width="380" height="44" rx="14" fill="#0f172a"/>
+  <rect x="670" y="282" width="380" height="22" fill="#0f172a"/>
+  <text x="860" y="288" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#34d399">On a break 24 Dec–5 Jan · orders ship 6 Jan</text>
+  <rect x="700" y="325" width="150" height="110" rx="10" fill="#d1fae5"/>
+  <rect x="870" y="325" width="150" height="110" rx="10" fill="#d1fae5"/>
+  <rect x="700" y="450" width="120" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="870" y="450" width="120" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="700" y="472" width="80" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="870" y="472" width="80" height="12" rx="6" fill="#e2e8f0"/>
+  <text x="670" y="560" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#0f172a">Pages stay in search</text>
+  <text x="670" y="592" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Orders ship when you're back</text>
+</svg>
