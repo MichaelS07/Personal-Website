@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "slug": "google-ads-christmas-refunds-conversion-adjustments-2026",
+      "title": "Take Christmas Refunds Out of Your Google Ads Results",
+      "date": "2026-12-28",
+      "category": "Paid Media",
+      "tags": [
+        "SEM",
+        "Shopify",
+        "E-commerce"
+      ],
+      "excerpt": "Google Ads keeps counting sales that came back as refunds. How to retract or restate them with conversion adjustments, and why the 7-day bidding window matters.",
+      "image": "images/blog/google-ads-christmas-refunds-conversion-adjustments-2026.svg",
+      "image_alt": "A Google Ads conversion list where a refunded Christmas order is retracted and a partial refund is restated to a lower value, with a 7-day bidding window marked",
+      "cta_headline": "Get refunds out of your Google Ads numbers.",
+      "cta_text": "Send the store URL. I'll reply within one business day (Christchurch time) with what I'd check in your conversion setup before you plan next year."
+    },
+    {
       "slug": "christmas-gift-cards-after-cutoff-2026",
       "title": "Missed the Christmas Cut-Off? Make Gift Cards Your Main Offer",
       "date": "2026-12-21",
